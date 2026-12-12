@@ -4,6 +4,14 @@ I build agent tools, deterministic simulations, and ways to tell whether they ac
 
 [Portfolio](https://yagizkaterli-portfolio.vercel.app/) · [CV (PDF)](https://yagizkaterli-portfolio.vercel.app/Yagiz-Katerli-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/yagizkaterli/)
 
+## UMBRA · The Listening Field
+
+[![An animated camera pullback reveals amber and cyan particles gathering into a three-crossing knot.](./umbra-preview.webp)](https://raw.githubusercontent.com/yagizkaterli/yagizkaterli/0f6e86ac2d14a8d6411011090dbaf64d2add977e/umbra-lock.mp4)
+
+**[Watch with sound · 12 seconds](https://raw.githubusercontent.com/yagizkaterli/yagizkaterli/0f6e86ac2d14a8d6411011090dbaf64d2add977e/umbra-lock.mp4)** · Rust simulation · 2,048 coupled oscillators
+
+I wanted to see and hear the moment a crowd finds a common rhythm. In this AI-assisted experiment, the winding is fixed. As the oscillators synchronize, the knot comes into focus and two tones settle into tune. Turn coupling off and the particles stay dispersed.
+
 ## Start with a result
 
 | Work | What it does | What you can verify |
