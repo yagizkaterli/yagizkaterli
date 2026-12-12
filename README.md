@@ -1,28 +1,29 @@
-# Yağız Katerli
+# Hi, I’m Yağız Katerli
 
-I build agent tools, deterministic simulations, and ways to tell whether they actually work.
+I like turning a bit of math into something you can play with, watch, or hear. Lately I’ve been building simulations in Rust and learning how to tell a story with them.
 
-[Portfolio](https://yagizkaterli-portfolio.vercel.app/) · [CV (PDF)](https://yagizkaterli-portfolio.vercel.app/Yagiz-Katerli-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/yagizkaterli/)
+[Portfolio](https://yagizkaterli-portfolio.vercel.app/) · [CV](https://yagizkaterli-portfolio.vercel.app/Yagiz-Katerli-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/yagizkaterli/)
 
 ## UMBRA · The Listening Field
 
-[![An animated camera pullback reveals amber and cyan particles gathering into a three-crossing knot.](./umbra-preview.webp)](https://raw.githubusercontent.com/yagizkaterli/yagizkaterli/0f6e86ac2d14a8d6411011090dbaf64d2add977e/umbra-lock.mp4)
+[![Amber and cyan particles drift past the camera. As it pulls back, the cloud gathers into a knot.](https://raw.githubusercontent.com/yagizkaterli/yagizkaterli/0f6e86ac2d14a8d6411011090dbaf64d2add977e/umbra-preview.webp)](https://raw.githubusercontent.com/yagizkaterli/yagizkaterli/0f6e86ac2d14a8d6411011090dbaf64d2add977e/umbra-lock.mp4)
 
-**[Watch with sound · 12 seconds](https://raw.githubusercontent.com/yagizkaterli/yagizkaterli/0f6e86ac2d14a8d6411011090dbaf64d2add977e/umbra-lock.mp4)** · Rust simulation · 2,048 coupled oscillators
+**[Watch with sound ↗](https://raw.githubusercontent.com/yagizkaterli/yagizkaterli/0f6e86ac2d14a8d6411011090dbaf64d2add977e/umbra-lock.mp4)** &nbsp; · &nbsp; 12 seconds &nbsp; · &nbsp; Rust
 
-I wanted to see and hear the moment a crowd finds a common rhythm. In this AI-assisted experiment, the winding is fixed. As the oscillators synchronize, the knot comes into focus and two tones settle into tune. Turn coupling off and the particles stay dispersed.
+What would it sound like if 2,048 oscillators found a common rhythm?
 
-## Start with a result
+I chose the path the particles follow. How closely they move together comes from the way the oscillators influence one another. As the knot comes into focus, listen for the beating between two tones to slow down.
 
-| Work | What it does | What you can verify |
-| --- | --- | --- |
-| **Next Coast · Game Studio** | An ocean skimboarding game with a repeatable physics simulation. | [Browser prototype](https://yagizkaterli-portfolio.vercel.app/demos/next-coast/lobi-games/skim/index.html) · [Gameplay walkthrough](https://yagizkaterli-portfolio.vercel.app/#film-next-coast-oyuncu-ogretici). These show an earlier public build. |
-| **Lobby** | A shared workspace where agent proposals and human decisions can be reviewed in context. | [Product walkthrough](https://lobi-landing.vercel.app/#mechanism). |
-| **LearnWit** | Worked examples and practice questions turn mathematical models into exercises learners can try. | [Bisection lesson walkthrough](https://yagizkaterli-portfolio.vercel.app/#film-learnwit-bisection). |
-| **Treehouse** | My Go contribution helps users tell a checked-out branch from a detached checkout or a read failure, and keeps damaged worktrees out of reuse. | [Upstream PR #134](https://github.com/kunchenguid/treehouse/pull/134) · [Shipped in v3.0.0](https://github.com/kunchenguid/treehouse/releases/tag/v3.0.0). |
+**What I’m trying next:** how much of the simulation can I recover just by looking at the film? So far, one frame was enough to pick the right coupling strength from eight candidates with the camera fixed. I’d like to see what happens when the camera changes, too.
 
-## How I work
+## Other things you can try
 
-I define the problem and the acceptance criteria, use AI-assisted implementation, and check the result against a reproducible test or an artifact someone can inspect. A demo shows what works there, not that a private system is generally available or production-ready.
+- **[Next Coast](https://yagizkaterli-portfolio.vercel.app/demos/next-coast/lobi-games/skim/index.html)** — Skim across a wave in an early browser build, or [watch a run](https://yagizkaterli-portfolio.vercel.app/#film-next-coast-oyuncu-ogretici).
+- **[LearnWit](https://yagizkaterli-portfolio.vercel.app/#film-learnwit-bisection)** — See how repeatedly halving an interval gets you closer to a root.
+- **[Lobby](https://lobi-landing.vercel.app/#mechanism)** — Follow a proposal from an AI agent to a human decision.
 
-Most project source is private. The walkthroughs above are public.
+## A small open-source contribution
+
+In [Treehouse](https://github.com/kunchenguid/treehouse/pull/134), I worked on a Git edge case: a detached checkout and a failed read could look the same. My Go patch helps tell them apart and keeps damaged worktrees out of reuse. It shipped in [v3.0.0](https://github.com/kunchenguid/treehouse/releases/tag/v3.0.0).
+
+I use AI tools to help write code and test ideas. If you try a demo and spot something I missed, I’d love to hear about it.
