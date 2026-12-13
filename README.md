@@ -18,12 +18,26 @@ I chose the path the particles follow. How closely they move together comes from
 
 ## Other things you can try
 
+- **[Seven portable skills](./skills/README.md)** — Plain-text prompts for planning experiments, handing off work and checking results. I tried one on two small local models. One returned valid JSON with the frame numbers swapped, so I’ve included the failing example.
+
 - **[Next Coast](https://yagizkaterli-portfolio.vercel.app/demos/next-coast/lobi-games/skim/index.html)** — Skim across a wave in an early browser build, or [watch a run](https://yagizkaterli-portfolio.vercel.app/#film-next-coast-oyuncu-ogretici).
 - **[LearnWit](https://yagizkaterli-portfolio.vercel.app/#film-learnwit-bisection)** — See how repeatedly halving an interval gets you closer to a root.
 - **[Lobby](https://lobi-landing.vercel.app/#mechanism)** — Follow a proposal from an AI agent to a human decision.
 
-## A small open-source contribution
+## Open-source contributions
 
-In [Treehouse](https://github.com/kunchenguid/treehouse/pull/134), I worked on a Git edge case: a detached checkout and a failed read could look the same. My Go patch helps tell them apart and keeps damaged worktrees out of reuse. It shipped in [v3.0.0](https://github.com/kunchenguid/treehouse/releases/tag/v3.0.0).
+**Merged upstream**
+
+- [Treehouse · Go](https://github.com/kunchenguid/treehouse/pull/134) — Distinguish a detached checkout from a failed Git read and keep damaged worktrees out of reuse. Shipped in [v3.0.0](https://github.com/kunchenguid/treehouse/releases/tag/v3.0.0).
+- [Herdr Tern plugin](https://github.com/gabrielmoreira/herdr-tern-plugin/pull/2) — After [reproducing a flaky import test](https://github.com/gabrielmoreira/herdr-tern-plugin/issues/1), I changed it to wait for the picker before reading its rows.
+
+<details>
+<summary>Other patches, bug reports and proposals</summary>
+
+**Patches closed without merging** · [OMP Herdsman standalone build](https://github.com/Battlelamb/omp-herdsman/pull/1) · [Firstmate language matching](https://github.com/kunchenguid/firstmate/pull/4566) · [Awesome Tern listing](https://github.com/theblazehen/awesome-tern/pull/74)
+
+**Issues and proposals** · [Bun on Windows](https://github.com/oven-sh/bun/issues/44109) · [Ephyra shrinking reports](https://github.com/datadog-labs/ephyra/issues/62) · [Glide coordination](https://github.com/kvnloo/glide/issues/407) · [OSIL execution receipts](https://github.com/cemphlvn/OSIL/issues/8) · [Jev Gate submission](https://github.com/favoyang/jevfast-public/issues/10)
+
+</details>
 
 I use AI tools to help write code and test ideas. If you try a demo and spot something I missed, I’d love to hear about it.
